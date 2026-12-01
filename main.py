@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-ENTRY = "Sorry I missed standup, my cat sat on my laptop and would not move."
+ENTRY = "Sorry I missed standup — my toddler hid my headset in her toy teapot and said it had to steep before the meeting."
 
 
 def main() -> None:
