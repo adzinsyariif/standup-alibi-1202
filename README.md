@@ -1,8 +1,8 @@
 # Standup Alibi Sprint
 
-![make.fun](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)
-![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/adzinsyariif/standup-alibi-1202/rank.svg)
-![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/adzinsyariif/standup-alibi-1202/reward.svg)
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/adzinsyariif/standup-alibi-1202/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/adzinsyariif/standup-alibi-1202/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
 Entry for the make.fun bounty **Standup Alibi Sprint**
 (`u-lively-coyote-81-standup-alibi-sprint-7a5a6101`): the funniest one-line
